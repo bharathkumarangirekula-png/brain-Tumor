@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.env
+.vscode/
+.idea/
+*.egg-info/
+dist/
+build/
+# model artifacts (uncomment if you prefer not to track trained artifacts)
+# stroke_model.pkl
+# scaler.pkl
